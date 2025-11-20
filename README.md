@@ -18,5 +18,5 @@ all repositories in this profile are related to my learning journey in AI & DS.
 A collection of my university coursework and technical practice.  
 
 ### Includes
-- **[DSA](https://github.com/hari-scsvmv/DSA)** – Lab record containing all Data Structure experiments implemented from scratch in C.
-- **[CPP](https://github.com/hari-scsvmv/CPP)** – Lab record for Object-Oriented Programming using C++ focusing on clarity, structure, and understanding.
+- **📘[DSA](https://github.com/hari-scsvmv/DSA)** – Lab record containing all Data Structure experiments implemented from scratch in C.
+- **📘[CPP](https://github.com/hari-scsvmv/CPP)** – Lab record for Object-Oriented Programming using C++ focusing on clarity, structure, and understanding.
